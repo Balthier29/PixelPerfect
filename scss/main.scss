@@ -1,0 +1,7 @@
+/* compilacion de carpetas con los datos mas importantes, abstract
+va primero debido a que contine los datos de mixin y variables en 
+nuestro index.scss */
+
+@use 'abstracts';
+@use 'base/reset';
+@use 'components/cardCurso'; 

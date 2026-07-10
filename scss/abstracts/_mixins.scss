@@ -1,0 +1,8 @@
+@use 'variable' as *;
+@use 'sass:map';
+
+@mixin centrado-grid{
+    justify-self: center;
+    align-self: center;
+}
+
